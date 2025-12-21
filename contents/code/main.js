@@ -15,22 +15,22 @@ function updateBrowser(activityId) {
     const browser = mapping[activityId];
     
     if (!browser) {
-        print("ActivityBrowserSwitcher: No mapping for activity: " + activityId);
+        console.info("ActivityBrowserSwitcher: No mapping for activity: " + activityId);
         return;
     }
 
-    print("ActivityBrowserSwitcher: Switching to browser: " + browser + " for activity: " + activityId);
-    
+    console.info("ActivityBrowserSwitcher: Switching to browser: " + browser + " for activity: " + activityId);
+
     callDBus(
         'nl.dvdgiessen.dbusapplauncher',
         '/nl/dvdgiessen/DBusAppLauncher',
         'nl.dvdgiessen.dbusapplauncher.Exec',
         'Cmd',
-        'xdg-settings set default-web-browser ' + browser
+        `xdg-settings set default-web-browser ${browser}`
     );
 }
 
 workspace.currentActivityChanged.connect(updateBrowser);
 
-print("ActivityBrowserSwitcher: Script loaded");
+console.info("ActivityBrowserSwitcher: Script loaded");
 updateBrowser(workspace.currentActivity);
