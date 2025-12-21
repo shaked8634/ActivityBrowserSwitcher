@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>ActivityBrowserSwitcherConfig</class>
+    <widget class="QWidget" name="ActivityBrowserSwitcherConfig">
+        <layout class="QVBoxLayout">
+            <item>
+                <widget class="QLabel">
+                    <property name="text"><string>Map Activities to Browsers</string></property>
+                </widget>
+            </item>
+            <item>
+                <layout class="QGridLayout">
+                    <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Activity UUID</string></property></widget></item>
+                    <item row="0" column="1"><widget class="QLabel"><property name="text"><string>Browser (.desktop)</string></property></widget></item>
+
+                    <item row="1" column="0"><widget class="QLineEdit" name="kcfg_ActivityId1"/></item>
+                    <item row="1" column="1"><widget class="QLineEdit" name="kcfg_Browser1"/></item>
+
+                    <item row="2" column="0"><widget class="QLineEdit" name="kcfg_ActivityId2"/></item>
+                    <item row="2" column="1"><widget class="QLineEdit" name="kcfg_Browser2"/></item>
+
+                    <item row="3" column="0"><widget class="QLineEdit" name="kcfg_ActivityId3"/></item>
+                    <item row="3" column="1"><widget class="QLineEdit" name="kcfg_Browser3"/></item>
+
+                    <item row="4" column="0"><widget class="QLineEdit" name="kcfg_ActivityId4"/></item>
+                    <item row="4" column="1"><widget class="QLineEdit" name="kcfg_Browser4"/></item>
+                </layout>
+            </item>
+            <item>
+                <widget class="QLabel">
+                    <property name="text"><string>Get UUIDs: qdbus6 org.kde.ActivityManager /ActivityManager/Activities ListActivities</string></property>
+                    <property name="wordWrap"><bool>true</bool></property>
+                </widget>
+            </item>
+        </layout>
+    </widget>
+</ui>

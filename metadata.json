@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "activitybrowserswitcher",
+        "Name": "Activity Browser Switcher",
+        "Description": "Switch default browser based on KDE Activity",
+        "Icon": "preferences-system-windows",
+        "Version": "1.0",
+        "License": "GPLv3",
+        "Authors": [{"Name": "Developer"}]
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted"
+}
